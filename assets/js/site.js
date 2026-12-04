@@ -25,9 +25,9 @@
     root.setAttribute('data-theme', theme)
     toggle.setAttribute('aria-label', theme === 'dark' ? T.toLight : T.toDark)
     toggle.textContent = theme === 'dark' ? T.light : T.dark
-    // Captures de l'app dans le thème de la page (fichiers captures/dark-… et captures/light-…)
+    // Captures de l'app dans le thème de la page (fichiers captures/dark-…, captures/light-… et captures/en-dark-…, captures/en-light-…)
     document.querySelectorAll('img[src*="captures/"]').forEach(function (img) {
-      var src = img.getAttribute('src'), next = src.replace(/captures\/(dark|light)-/, 'captures/' + theme + '-')
+      var src = img.getAttribute('src'), next = src.replace(/captures\/(en-)?(dark|light)-/, 'captures/$1' + theme + '-')
       if (next !== src) img.setAttribute('src', next)
     })
   }
@@ -67,7 +67,7 @@
 
   // Chiffres vivants : compteur au premier affichage (la valeur finale est déjà dans le HTML)
   var motion = root.classList.contains('motion-ok')
-  var fmtEur = new Intl.NumberFormat(T.locale, { style: 'currency', currency: 'EUR' })
+  var fmtEur = new Intl.NumberFormat(T.locale, { style: 'currency', currency: EN ? 'GBP' : 'EUR' })
   var fmtInt = new Intl.NumberFormat(T.locale)
   if (motion) document.querySelectorAll('[data-count]').forEach(function (el) {
     var target = +el.getAttribute('data-count')
