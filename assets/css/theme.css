@@ -1,69 +1,62 @@
 /* ==========================================================================================
    Jetons de couleur des thèmes sombre et clair.
    C'est le SEUL fichier du site qui contient des couleurs : tout le reste utilise var(--…).
+   Nouvelle direction artistique, calquée sur l'application (tuiles pleines, sans bordure ni ombre).
    Le sombre est la valeur par défaut ; le clair s'active avec data-theme="light" sur <html>.
    ========================================================================================== */
 
 :root,
 :root[data-theme='dark'] {
   color-scheme: dark;
-  --bg: #0c0e11;
-  --sidebar-bg: rgba(10, 12, 15, 0.95);
-  --sidebar-border: rgba(255, 255, 255, 0.08);
-  --tabbar-bg: rgba(28, 31, 36, 0.72);
-  --tabbar-border: rgba(255, 255, 255, 0.1);
-  --tabbar-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
-  --card-bg: rgba(18, 21, 26, 0.98);
-  --card-solid: #12151a;
-  --card-border: rgba(255, 255, 255, 0.08);
-  --text: #eceff3;
+  --bg: #0c0c0e;
+  --sidebar-bg: #0c0c0e;
+  --sidebar-border: #232325;
+  --card-bg: #1c1c1e; /* panneau */
+  --card-solid: #242426; /* tuile */
+  --card-border: transparent;
+  --fill: #2a2a2c;
+  --text: #f5f5f7;
   --text-strong: #ffffff;
-  --text-body: #e3e8ee;
-  --text-secondary: #c3cad4;
-  --text-muted: #9ba3ae;
-  --nav-text: #b4bcc7;
-  --nav-active-bg: rgba(255, 255, 255, 0.09);
+  --text-body: #e5e5ea;
+  --text-secondary: #d1d1d6;
+  --text-muted: #98989d;
+  --nav-text: #d1d1d6;
+  --nav-active-bg: #2c2c2e;
   --nav-active-text: #ffffff;
-  --accent: #34d399;
-  --on-accent: #08110d;
-  --kpi-highlight: #34d399;
-  --bar: #34d399;
-  --danger: #f87171;
-  --danger-bar: #f87171;
-  --track: rgba(255, 255, 255, 0.09);
-  --divider: rgba(255, 255, 255, 0.1);
-  --control-bg: rgba(18, 21, 26, 0.85);
-  --control-border: rgba(255, 255, 255, 0.2);
-  --input-bg: rgba(255, 255, 255, 0.05);
-  --input-border: rgba(255, 255, 255, 0.22);
-  --chip-border: rgba(255, 255, 255, 0.25);
-  --placeholder: #9ba3ae;
-  --lift-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
-  --stripe-1: #11141a;
-  --stripe-2: #14181f;
-  --stripe-3: #181d25;
-  --stripe-hl: #11141a;
-  --stripe-tint: rgba(52, 211, 153, 0.035);
-  /* Intensité du fond à bandes */
-  --stripes-opacity: 0.5;
+  /* « accent » = bouton principal : blanc sur sombre. La marque verte ne sert qu'au logo. */
+  --accent: #f5f5f7;
+  --on-accent: #000000;
+  --brand: #34d399;
+  --on-brand: #08110d;
+  --hot: #ff6a3d; /* aujourd'hui / actif */
+  --focus: #0a84ff;
+  --kpi-highlight: #30d158;
+  --bar: #30d158;
+  --danger: #ff6a3d;
+  --danger-bar: #ff6a3d;
+  --track: #2c2c2e;
+  --divider: #2c2c2e;
+  --control-bg: #2a2a2c;
+  --control-border: transparent;
+  --input-bg: #2a2a2c;
+  --input-border: #7a7a7f;
+  --chip-border: #48484a;
+  --placeholder: #98989d;
+  --lift-shadow: none;
 
-  /* Étiquettes (tâches) : le texte de l'étiquette est toujours écrit */
-  --label-red: #f87171;
-  --label-orange: #fb923c;
-  --label-yellow: #facc15;
-  --label-green: #34d399;
-  --label-blue: #60a5fa;
-  --label-purple: #c084fc;
-  --label-gray: #9ba3ae;
-  /* Boutons de fenêtre des faux écrans (fermer, réduire, agrandir) */
-  --window-close: #ff5f57;
-  --window-minimize: #febc2e;
-  --window-zoom: #28c840;
+  /* Étiquettes : teinte du texte, le texte de l'étiquette est toujours écrit */
+  --label-red: #ff6a3d;
+  --label-orange: #ff9f0a;
+  --label-yellow: #ffd60a;
+  --label-green: #30d158;
+  --label-blue: #409cff;
+  --label-purple: #bf5af2;
+  --label-gray: #98989d;
   /* Pictogrammes de catégories */
-  --cat-housing: #7dd3fc;
-  --cat-groceries: #bef264;
-  --cat-transport: #67e8f9;
-  --cat-leisure: #fcd34d;
+  --cat-housing: #9887ef;
+  --cat-groceries: #00a888;
+  --cat-transport: #338ced;
+  --cat-leisure: #e24d8b;
   /* Diagramme de flux */
   --flow-income: #3987e5;
   --flow-savings: #199e70;
@@ -76,60 +69,54 @@
 
 :root[data-theme='light'] {
   color-scheme: light;
-  --bg: #e6f1f0;
-  --sidebar-bg: rgba(255, 255, 255, 0.9);
-  --sidebar-border: rgba(15, 42, 46, 0.1);
-  --tabbar-bg: rgba(255, 255, 255, 0.75);
-  --tabbar-border: rgba(15, 42, 46, 0.1);
-  --tabbar-shadow: 0 10px 30px rgba(15, 42, 46, 0.15);
-  --card-bg: rgba(255, 255, 255, 0.98);
-  --card-solid: #ffffff;
-  --card-border: rgba(15, 42, 46, 0.08);
-  --text: #0f2a2e;
-  --text-strong: #0f2a2e;
-  --text-body: #1d3a3e;
-  --text-secondary: #2f4a4e;
-  --text-muted: #4f6a6e;
-  --nav-text: #2f4a4e;
-  --nav-active-bg: rgba(11, 107, 106, 0.14);
-  --nav-active-text: #0a3c3d;
-  --accent: #0b6b6a;
+  --bg: #ebebf0;
+  --sidebar-bg: #ebebf0;
+  --sidebar-border: #dcdce1;
+  --card-bg: #ffffff;
+  --card-solid: #f4f4f7;
+  --card-border: transparent;
+  --fill: #e5e5ea;
+  --text: #1c1c1e;
+  --text-strong: #000000;
+  --text-body: #2c2c2e;
+  --text-secondary: #48484a;
+  --text-muted: #636366;
+  --nav-text: #48484a;
+  --nav-active-bg: #dcdce2;
+  --nav-active-text: #000000;
+  --accent: #1c1c1e;
   --on-accent: #ffffff;
-  --kpi-highlight: #0f2a2e;
-  --bar: #2e8f8c;
-  --danger: #a93b22;
-  --danger-bar: #d9573a;
-  --track: rgba(15, 42, 46, 0.1);
-  --divider: rgba(15, 42, 46, 0.12);
-  --control-bg: rgba(255, 255, 255, 0.7);
-  --control-border: rgba(15, 42, 46, 0.25);
-  --input-bg: #ffffff;
-  --input-border: rgba(15, 42, 46, 0.28);
-  --chip-border: rgba(15, 42, 46, 0.3);
-  --placeholder: #4f6a6e;
-  --lift-shadow: 0 18px 40px rgba(15, 42, 46, 0.18);
-  --stripe-1: #e0edec;
-  --stripe-2: #daeae8;
-  --stripe-3: #d3e5e3;
-  --stripe-hl: rgba(255, 255, 255, 0.4);
-  --stripe-tint: rgba(255, 201, 163, 0.2);
-  --stripes-opacity: 0.35;
+  --brand: #34d399;
+  --on-brand: #08110d;
+  --hot: #c4380f;
+  --focus: #0a64d8;
+  --kpi-highlight: #178034;
+  --bar: #25a244;
+  --danger: #c4380f;
+  --danger-bar: #e85a2c;
+  --track: #e5e5ea;
+  --divider: #e5e5ea;
+  --control-bg: #e5e5ea;
+  --control-border: transparent;
+  --input-bg: #f4f4f7;
+  --input-border: #8e8e93;
+  --chip-border: #aeaeb2;
+  --placeholder: #636366;
+  --lift-shadow: none;
 
-  --label-red: #a93b22;
+  --label-red: #c4380f;
   --label-orange: #9a4a00;
   --label-yellow: #7a5b00;
-  --label-green: #0b6b4a;
-  --label-blue: #1d4f9c;
-  --label-purple: #6b3fa0;
-  --label-gray: #4f6a6e;
-  --window-close: #ff5f57;
-  --window-minimize: #febc2e;
-  --window-zoom: #28c840;
+  --label-green: #178034;
+  --label-blue: #0a5cc4;
+  --label-purple: #8a2fc0;
+  --label-gray: #636366;
   /* Teintes foncées du thème clair */
-  --cat-housing: #0369a1;
-  --cat-groceries: #4d7c0f;
-  --cat-transport: #0e7490;
-  --cat-leisure: #92400e;
+  --cat-housing: #5b49c4;
+  --cat-groceries: #00796b;
+  --cat-transport: #1a62b8;
+  --cat-leisure: #b8305f;
+  /* Diagramme de flux */
   --flow-income: #3987e5;
   --flow-savings: #199e70;
   --flow-c1: #c98500;
