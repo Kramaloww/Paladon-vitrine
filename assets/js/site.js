@@ -25,6 +25,11 @@
     root.setAttribute('data-theme', theme)
     toggle.setAttribute('aria-label', theme === 'dark' ? T.toLight : T.toDark)
     toggle.textContent = theme === 'dark' ? T.light : T.dark
+    // Captures de l'app dans le thème de la page (fichiers captures/dark-… et captures/light-…)
+    document.querySelectorAll('img[src*="captures/"]').forEach(function (img) {
+      var src = img.getAttribute('src'), next = src.replace(/captures\/(dark|light)-/, 'captures/' + theme + '-')
+      if (next !== src) img.setAttribute('src', next)
+    })
   }
   applyTheme(root.getAttribute('data-theme') === 'light' ? 'light' : 'dark')
   toggle.addEventListener('click', function () {
