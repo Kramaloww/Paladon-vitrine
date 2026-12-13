@@ -147,7 +147,7 @@
       fbtns.forEach(function (o) { o.setAttribute('aria-pressed', o === b ? 'true' : 'false') })
       srcList.classList.add('open')
       document.querySelectorAll('.sources li').forEach(function (li) {
-        li.hidden = b.getAttribute('data-f') !== 'all' && li.getAttribute('data-cat') !== b.getAttribute('data-f')
+        li.hidden = b.getAttribute('data-f') !== 'all' && li.getAttribute('data-cat').split(' ').indexOf(b.getAttribute('data-f')) < 0
       })
     })
   })

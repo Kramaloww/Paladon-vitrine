@@ -17,7 +17,7 @@ Paladon brings your finances, investments, news, tasks and alerts together in a 
 
 ## Status
 
-Paladon is a **non-commercial** personal project: the app is not for sale and not available yet. This site is here to find out whether there is real demand for it. The app is currently in French only.
+Paladon is a **non-commercial** personal project: the app is not for sale and not available yet. This site is here to find out whether there is real demand for it. The app is available in French and English (France and the United Kingdom).
 Interested? Write to us at **contact@paladon.net**.
 
 ---
