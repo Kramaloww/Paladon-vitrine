@@ -6,7 +6,7 @@ html{background:var(--sky,#000)}
 body{font:400 18px/1.5 Host,system-ui,sans-serif;color:#fff;-webkit-font-smoothing:antialiased;overflow-x:clip;-webkit-user-select:none;user-select:none}
 p,h3,.legal{-webkit-user-select:text;user-select:text}.hero{cursor:grab}.hero:active{cursor:grabbing}
 /* couleurs des applications : le seul endroit où elles sont écrites, le ciel les relit ici (--c : couleur, --i : encre posée dessus) */
-.lifeline{--c:#34D399;--i:#08110D}.finsight{--c:#A48BFA;--i:#12082A}.mindform{--c:#FB923C;--i:#1A0D04}.operator{--c:#409CFF;--i:#04111F}
+.lifeline{--c:#34D399;--i:#06170F}.finsight{--c:#A48BFA;--i:#13101E}.mindform{--c:#FB923C;--i:#1C0F06}.operator{--c:#409CFF;--i:#09131F}
 a{color:inherit;text-decoration:none}[hidden]{display:none!important}svg{display:block}
 :focus-visible{outline:2px solid #fff;outline-offset:4px;border-radius:8px}
 h1,h2{font-weight:400;letter-spacing:-.045em;line-height:1;text-wrap:balance}
