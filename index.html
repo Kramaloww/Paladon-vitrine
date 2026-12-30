@@ -1,323 +1,93 @@
 <!doctype html>
-<html lang="fr" data-theme="dark">
+<html lang="fr" class="snap">
 <head>
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Paladon, un copilote financier qui reste chez vous</title>
-  <meta name="description" content="Paladon réunit vos comptes, vos placements et vos tâches sur votre propre machine, avec une IA locale. Un projet personnel, sans but commercial.">
+  <title>Paladon, quatre applications qui restent chez vous</title>
+  <meta name="description" content="Le quotidien et l’argent, la bourse, les idées, les agents IA : quatre applications reliées, installées sur votre propre machine. Un projet personnel, sans but commercial.">
   <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark">
   <link rel="canonical" href="https://paladon.net/">
   <link rel="alternate" hreflang="fr" href="https://paladon.net/">
   <link rel="alternate" hreflang="en" href="https://paladon.net/en/">
   <link rel="alternate" hreflang="x-default" href="https://paladon.net/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Paladon">
-  <meta property="og:title" content="Paladon, un copilote financier qui reste chez vous">
-  <meta property="og:description" content="Paladon réunit vos comptes, vos placements et vos tâches sur votre propre machine, avec une IA locale. Un projet personnel, sans but commercial.">
+  <meta property="og:title" content="Paladon, quatre applications qui restent chez vous">
+  <meta property="og:description" content="Le quotidien et l’argent, la bourse, les idées, les agents IA : quatre applications reliées, installées sur votre propre machine. Un projet personnel, sans but commercial.">
   <meta property="og:url" content="https://paladon.net/">
-  <meta property="og:image" content="https://paladon.net/assets/img/og-image-hero.png">
-  <meta name="twitter:image" content="https://paladon.net/assets/img/og-image-hero.png">
+  <meta property="og:image" content="https://paladon.net/assets/img/og-fr.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Paladon : le titre de la page et l'écran Aujourd'hui de l'application, avec le reste à vivre jusqu'à la prochaine paie (données fictives).">
+  <meta property="og:image:alt" content="Paladon : le titre « Quatre applications gravitent autour de vous » devant une nébuleuse de quatre couleurs.">
   <meta property="og:locale" content="fr_FR">
-  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="en_GB">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Paladon", "alternateName": "paladon.net", "url": "https://paladon.net/", "inLanguage": "fr", "description": "Paladon réunit vos comptes, vos placements et vos tâches sur votre propre machine, avec une IA locale. Un projet personnel, sans but commercial."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Paladon", "alternateName": "paladon.net", "url": "https://paladon.net/", "inLanguage": "fr", "description": "Le quotidien et l’argent, la bourse, les idées, les agents IA : quatre applications reliées, installées sur votre propre machine. Un projet personnel, sans but commercial."}</script>
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <script src="assets/js/theme-init.js"></script>
-  <link rel="stylesheet" href="assets/css/theme.css">
+  <link rel="preload" href="assets/fonts/host-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/site.css">
+  <script src="assets/js/content.fr.js" defer></script>
+  <script src="assets/js/sky.js" defer></script>
   <script src="assets/js/site.js" defer></script>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="4"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
-  <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/></symbol>
-  <symbol id="i-server" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="7" rx="3"/><rect x="4" y="13" width="16" height="7" rx="3"/><path d="M8 7.5h.01M8 16.5h.01"/></symbol>
-</svg>
-<a class="skip-link" href="#contenu">Aller au contenu</a>
+<a class="skip" href="#applications">Aller au contenu</a>
+<canvas id="sky" aria-hidden="true"></canvas>
 
-<header class="site-header" id="haut">
-  <div class="wrap bar">
-    <a class="brand" href="#haut" aria-label="Paladon, retour en haut de la page">
-      <svg class="logo" width="30" height="30" viewBox="0 0 36 36" aria-hidden="true" focusable="false">
-        <rect class="logo-tile" width="36" height="36" rx="12"/>
-        <rect class="logo-ink" x="9" y="8" width="6" height="20" rx="3"/>
-        <circle class="logo-ring" cx="20.5" cy="15" r="5.5"/>
-      </svg>
-      <span>Paladon</span>
-    </a>
-    <nav aria-label="Sections de la page">
-      <ul>
-        <li><a href="#captures">Captures</a></li>
-        <li><a href="#fabrication">Comment c'est fait</a></li>
-        <li><a href="#journal">Journal</a></li>
-        <li><a href="#contact">Contact</a></li>
-        <li class="tools"><a href="en/index.html" hreflang="en" lang="en" aria-label="English version of this site">EN</a></li>
-        <li class="tools"><button class="theme-toggle" type="button" aria-label="Passer au thème clair">Clair</button></li>
-      </ul>
-    </nav>
-  </div>
-</header>
+<header><a class="brand" href="#" aria-label="Paladon, retour à l’accueil"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="12" fill="#fff"/><rect x="9" y="8" width="6" height="20" rx="3"/><circle cx="20.5" cy="15" r="5.5" fill="none" stroke="#000" stroke-width="4.5"/></svg>Paladon</a><nav aria-label="Principal"><button id="b" type="button" aria-controls="apps">Applications</button><a href="#ensemble">Ensemble</a><a href="#maison">Chez vous</a><a href="#api">API</a><a href="#contact">Contact</a><a class="lang" href="en/index.html" hreflang="en" lang="en" aria-label="English version of this site">EN</a></nav><div id="apps" hidden></div></header>
 
-<main id="contenu">
+<main id="home" tabindex="-1">
+  <section class="hero" data-cam="hero"><h1 data-f>Quatre applications gravitent autour de vous.</h1><nav class="who" aria-label="Applications" data-f></nav></section>
 
-  <section class="opening wrap" aria-labelledby="titre">
-    <svg class="stripes" aria-hidden="true" focusable="false" viewBox="0 0 1600 1200" preserveAspectRatio="xMidYMid slice"><g transform="rotate(-35 800 600)">
-      <rect x="-200" y="-140" width="900" height="110" rx="55" fill="var(--text-muted)" fill-opacity=".05"/>
-      <rect x="650" y="40" width="1000" height="90" rx="45" fill="var(--brand)" fill-opacity=".1"/>
-      <rect x="-200" y="200" width="1000" height="120" rx="60" fill="var(--chip-border)" fill-opacity=".16"/>
-      <rect x="800" y="380" width="800" height="56" rx="28" fill="var(--text-muted)" fill-opacity=".05"/>
-      <rect x="-100" y="520" width="1100" height="100" rx="50" fill="var(--text-muted)" fill-opacity=".04"/>
-      <rect x="700" y="700" width="900" height="120" rx="60" fill="var(--chip-border)" fill-opacity=".16"/>
-      <rect x="-200" y="900" width="1000" height="80" rx="40" fill="var(--brand)" fill-opacity=".08"/>
-    </g></svg>
-    <div class="col">
-      <h1 id="titre">Vos comptes, vos placements et votre budget, sur votre propre machine.</h1>
-      <p>Paladon réunit au même endroit vos comptes, vos placements, vos tâches et vos habitudes. Vos données restent chez vous : rien n'est envoyé à un service en ligne, et l'IA tourne en local.</p>
-      <p class="invite">Paladon est un projet personnel, sans but commercial : rien n'est vendu. Il vous intéresse ? Écrivez-moi, je le partage gratuitement avec les personnes qui veulent l'installer chez elles.</p>
-      <ul class="facts"><li>Jamais exposé sur Internet</li><li>IA locale, rien ne sort</li><li>~1 000 tests</li></ul>
-      <p class="live"><span>Exemple fictif · reste à vivre jusqu'à la prochaine paie</span><strong data-count="212942" data-cents aria-label="2 129,42 euros">2 129,42 €</strong></p>
-    </div>
-    <div class="stage" data-stage>
-    <figure class="shot pc">
-      <img src="assets/img/captures/dark-accueil-1440.jpg" width="1440" height="900" alt="Écran Aujourd'hui de Paladon : le reste à vivre jusqu'à la prochaine paie, la courbe du solde des comptes courants, les prélèvements et les tâches de la semaine.">
-      <div class="pins"><span class="pin-wrap" style="left:31.6%;top:35%"><button type="button" class="pin" aria-expanded="false" aria-controls="tip-a1" aria-label="Explication numéro 1">1</button><span class="tip" id="tip-a1" role="note" hidden>Reste à vivre : ce qu'il vous reste jusqu'à la prochaine paie, une fois les prélèvements à venir retirés.</span></span><span class="pin-wrap" style="left:58%;top:43.5%"><button type="button" class="pin" aria-expanded="false" aria-controls="tip-a2" aria-label="Explication numéro 2">2</button><span class="tip" id="tip-a2" role="note" hidden>La frise des jours : les points indiquent les jours où tombe un prélèvement.</span></span><span class="pin-wrap" style="left:41.5%;top:56%"><button type="button" class="pin" aria-expanded="false" aria-controls="tip-a3" aria-label="Explication numéro 3">3</button><span class="tip" id="tip-a3" role="note" hidden>La courbe : le solde de vos comptes courants, avec en pointillés les prélèvements attendus.</span></span></div><figcaption>Aujourd'hui, l'écran du matin. Données fictives.</figcaption>
-    </figure>
-      <figure class="shot mini"><img src="assets/img/captures/dark-accueil-390.jpg" width="390" height="844" alt=""></figure>
-    </div>
-  </section>
+  <section id="applications" data-cam="shelf"><div class="stick"><h2>Chacune a son métier.</h2><div class="shelf"></div></div></section>
 
-  <section class="day wrap" id="journee" aria-labelledby="t-journee">
-    <h2 class="reveal" id="t-journee">Une journée avec Paladon</h2>
-    <div class="day-grid">
-    <div class="day-aside"><div class="sticky"><p class="big" data-big aria-hidden="true">7 h 40</p><p class="big-label" data-big-label aria-hidden="true">Dans le métro</p><p class="big-line" data-big-line aria-hidden="true">Le reste à vivre, sur iPhone.</p><nav aria-label="Moments de la journée"><ol class="frise"><li><a href="#m1">7 h 40</a></li><li><a href="#m2">9 h 15</a></li><li><a href="#m3">12 h 30</a></li><li><a href="#m4">18 h</a></li><li><a href="#m5">Dimanche soir</a></li></ol></nav></div></div>
-    <div class="day-list">
-
-    <article class="moment reveal" id="m1" data-line="Le reste à vivre, sur iPhone.">
-      <p class="hour"><time>7 h 40</time></p>
-      <div class="body">
-        <h3>Dans le métro</h3>
-        <p>Vous regardez ce qu'il vous reste à vivre jusqu'à la prochaine paie, depuis l'iPhone. Une seule page, pas de mot de passe de plus à retenir : l'accès passe par votre réseau privé.</p>
-      </div>
-      <figure class="shot phone"><img src="assets/img/captures/dark-accueil-390.jpg" width="390" height="844" loading="lazy" alt="Paladon sur iPhone : le reste à vivre, la semaine en cours et le début du graphique du solde."><figcaption>Sur iPhone. Données fictives.</figcaption></figure>
-    </article>
-
-    <article class="moment reveal" id="m2" data-line="Le budget du mois, enveloppe par enveloppe.">
-      <p class="hour"><time>9 h 15</time></p>
-      <div class="body">
-        <h3>Au bureau</h3>
-        <p>Vous jetez un œil au budget du mois : où part l'argent, ce qui reste dans chaque enveloppe.</p>
-      </div>
-      <figure class="shot"><img src="assets/img/captures/dark-budget-1440.jpg" width="1440" height="900" loading="lazy" alt="Page Budget de Paladon : dépenses du mois par catégorie et enveloppes."><div class="pins"><span class="pin-wrap" style="left:31.8%;top:26.8%"><button type="button" class="pin" aria-expanded="false" aria-controls="tip-b1" aria-label="Explication numéro 1">1</button><span class="tip" id="tip-b1" role="note" hidden>Solde du mois : vos revenus moins vos dépenses, comparé à la moyenne des trois derniers mois.</span></span><span class="pin-wrap" style="left:32.8%;top:58.8%"><button type="button" class="pin" aria-expanded="false" aria-controls="tip-b2" aria-label="Explication numéro 2">2</button><span class="tip" id="tip-b2" role="note" hidden>Les catégories : chaque barre montre la dépense du mois, le trait blanc votre moyenne.</span></span><span class="pin-wrap r" style="left:80%;top:58.8%"><button type="button" class="pin" aria-expanded="false" aria-controls="tip-b3" aria-label="Explication numéro 3">3</button><span class="tip" id="tip-b3" role="note" hidden>Catégories, Jours ou Flux : trois façons de regarder où part l'argent.</span></span></div><figcaption>Budget. Données fictives.</figcaption></figure>
-    </article>
-
-    <article class="moment reveal" id="m3" data-line="Les variations du jour sur vos placements.">
-      <p class="hour"><time>12 h 30</time></p>
-      <div class="body">
-        <h3>À la pause déjeuner</h3>
-        <p>Vous ouvrez Bourse, onglet Aujourd'hui : ce qui a bougé sur vos placements depuis hier, en quelques lignes.</p>
-      </div>
-      <figure class="shot"><img src="assets/img/captures/dark-bourse_aujourdhui-1440.jpg" width="1440" height="900" loading="lazy" alt="Bourse, onglet Aujourd'hui : variations du jour des titres suivis."><div class="pins"><span class="pin-wrap" style="left:39%;top:31.8%"><button type="button" class="pin" aria-expanded="false" aria-controls="tip-c1" aria-label="Explication numéro 1">1</button><span class="tip" id="tip-c1" role="note" hidden>Le point du jour : un résumé de la séance, à partir de chiffres calculés par le code ; l'IA locale peut le mettre en mots.</span></span><span class="pin-wrap r" style="left:64.3%;top:31.8%"><button type="button" class="pin" aria-expanded="false" aria-controls="tip-c2" aria-label="Explication numéro 2">2</button><span class="tip" id="tip-c2" role="note" hidden>La variation de la séance : les plus fortes hausses et baisses parmi vos titres suivis.</span></span></div><figcaption>Bourse, Aujourd'hui. Données fictives.</figcaption></figure>
-    </article>
-
-    <article class="moment reveal" id="m4" data-line="Les habitudes tenues, et celles à venir.">
-      <p class="hour"><time>18 h</time></p>
-      <div class="body">
-        <h3>En rentrant</h3>
-        <p>Vous retrouvez les habitudes du jour : ce que vous avez tenu, ce qu'il reste à faire avant ce soir.</p>
-      </div>
-      <figure class="shot"><img src="assets/img/captures/dark-habitudes-1440.jpg" width="1440" height="900" loading="lazy" alt="Page Habitudes de Paladon : suivi des habitudes de la semaine."><figcaption>Habitudes. Données fictives.</figcaption></figure>
-    </article>
-
-    <article class="moment reveal" id="m5" data-line="Le mois écoulé, expliqué par l'IA locale.">
-      <p class="hour"><time>Dimanche soir</time></p>
-      <div class="body">
-        <h3>La revue du mois</h3>
-        <p>Vous relisez le mois écoulé, de mois en mois. Le code calcule, l'IA explique : le texte d'accompagnement est écrit par l'IA locale, les chiffres viennent de fonctions testées.</p>
-      </div>
-      <figure class="shot"><img src="assets/img/captures/dark-revue-1440.jpg" width="1440" height="900" loading="lazy" alt="Revue du mois de Paladon : bilan des revenus et dépenses du mois avec un commentaire rédigé."><figcaption>Revue du mois. Données fictives.</figcaption></figure>
-    </article>
-    </div>
-    </div>
-  </section>
-
-  <section class="menus wrap" id="captures" aria-labelledby="t-menus">
-    <h2 class="reveal" id="t-menus">Les menus</h2>
-    <p class="intro">Le reste de l'application, page par page. Mêmes données fictives.</p>
-    <div class="window">
-      <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i><span>Paladon · données fictives</span></div>
-      <div class="win-body">
-    <div class="tabs" role="tablist" aria-label="Pages de l'application" aria-orientation="vertical" data-tabs>
-      <button type="button" role="tab" id="tab-patrimoine" aria-controls="p-patrimoine" aria-selected="true">Patrimoine</button>
-      <button type="button" role="tab" id="tab-comptes" aria-controls="p-comptes" aria-selected="false" tabindex="-1">Comptes</button>
-      <button type="button" role="tab" id="tab-bourse" aria-controls="p-bourse" aria-selected="false" tabindex="-1">Bourse</button>
-      <button type="button" role="tab" id="tab-mouvements" aria-controls="p-mouvements" aria-selected="false" tabindex="-1">Hausses et baisses</button>
-      <button type="button" role="tab" id="tab-secteurs" aria-controls="p-secteurs" aria-selected="false" tabindex="-1">Secteurs</button>
-      <button type="button" role="tab" id="tab-graphiques" aria-controls="p-graphiques" aria-selected="false" tabindex="-1">Graphiques</button>
-      <button type="button" role="tab" id="tab-taches" aria-controls="p-taches" aria-selected="false" tabindex="-1">Tâches</button>
-      <button type="button" role="tab" id="tab-habitudes" aria-controls="p-habitudes" aria-selected="false" tabindex="-1">Habitudes</button>
-      <button type="button" role="tab" id="tab-sports" aria-controls="p-sports" aria-selected="false" tabindex="-1">Sports</button>
-      <button type="button" role="tab" id="tab-paris" aria-controls="p-paris" aria-selected="false" tabindex="-1">Paris</button>
-    </div>
-        <div class="win-panels">
-    <div role="tabpanel" id="p-patrimoine" aria-labelledby="tab-patrimoine" tabindex="0"><figure class="shot"><img src="assets/img/captures/dark-patrimoine-1440.jpg" width="1440" height="900" loading="lazy" alt="Page Patrimoine : répartition et évolution du patrimoine."><figcaption>Patrimoine. Données fictives.</figcaption></figure></div>
-    <div role="tabpanel" id="p-comptes" aria-labelledby="tab-comptes" tabindex="0" hidden><figure class="shot"><img src="assets/img/captures/dark-patrimoine_comptes-1440.jpg" width="1440" height="900" loading="lazy" alt="Patrimoine, onglet Comptes : liste des comptes et de leurs soldes."><figcaption>Patrimoine, Comptes. Données fictives.</figcaption></figure></div>
-    <div role="tabpanel" id="p-bourse" aria-labelledby="tab-bourse" tabindex="0" hidden><figure class="shot"><img src="assets/img/captures/dark-bourse-1440.jpg" width="1440" height="900" loading="lazy" alt="Page Bourse : portefeuille et positions."><figcaption>Bourse. Données fictives.</figcaption></figure></div>
-    <div role="tabpanel" id="p-mouvements" aria-labelledby="tab-mouvements" tabindex="0" hidden><figure class="shot"><img src="assets/img/captures/dark-bourse_mouvements-1440.jpg" width="1440" height="900" loading="lazy" alt="Bourse, Hausses et baisses : secteurs du jour et tuiles des titres suivis."><figcaption>Bourse, Hausses et baisses. Données fictives, cours réels.</figcaption></figure></div>
-    <div role="tabpanel" id="p-secteurs" aria-labelledby="tab-secteurs" tabindex="0" hidden><figure class="shot"><img src="assets/img/captures/dark-bourse_secteurs-1440.jpg" width="1440" height="900" loading="lazy" alt="Bourse, Secteurs : variation moyenne de chaque secteur sur la séance."><figcaption>Bourse, Secteurs.</figcaption></figure></div>
-    <div role="tabpanel" id="p-graphiques" aria-labelledby="tab-graphiques" tabindex="0" hidden><figure class="shot"><img src="assets/img/captures/dark-bourse_graphiques-1440.jpg" width="1440" height="900" loading="lazy" alt="Bourse, onglet Graphiques : courbes de cours."><figcaption>Bourse, Graphiques. Données fictives.</figcaption></figure></div>
-    <div role="tabpanel" id="p-taches" aria-labelledby="tab-taches" tabindex="0" hidden><figure class="shot"><img src="assets/img/captures/dark-taches-1440.jpg" width="1440" height="900" loading="lazy" alt="Page Tâches : liste des choses à faire."><figcaption>Tâches. Données fictives.</figcaption></figure></div>
-    <div role="tabpanel" id="p-habitudes" aria-labelledby="tab-habitudes" tabindex="0" hidden><figure class="shot"><img src="assets/img/captures/dark-habitudes-1440.jpg" width="1440" height="900" loading="lazy" alt="Page Habitudes : suivi des habitudes."><figcaption>Habitudes. Données fictives.</figcaption></figure></div>
-    <div role="tabpanel" id="p-sports" aria-labelledby="tab-sports" tabindex="0" hidden><figure class="shot"><img src="assets/img/captures/dark-sports-1440.jpg" width="1440" height="900" loading="lazy" alt="Page Sports : prochains matchs, derniers résultats et classement des équipes suivies."><figcaption>Sports : les équipes suivies par le compte de démo.</figcaption></figure></div>
-    <div role="tabpanel" id="p-paris" aria-labelledby="tab-paris" tabindex="0" hidden><figure class="shot"><img src="assets/img/captures/dark-paris-1440.jpg" width="1440" height="900" loading="lazy" alt="Page Paris : paris fictifs sur le tennis."><figcaption>Paris (fictifs, tennis uniquement). Données fictives.</figcaption></figure></div>
-        </div>
+  <section class="links" id="ensemble" data-cam="links">
+    <div>
+      <h2 data-f>Et elles se connaissent.</h2>
+      <div class="duo" data-cam="calm">
+        <div data-f><div class="ic all"><span data-logo="lifeline"></span><span data-logo="finsight"></span><span data-logo="mindform"></span><span data-logo="operator"></span></div><h3>Un seul compte</h3><p>Connecté à l’une, connecté partout. Un bouton suffit pour passer de l’une à l’autre.</p></div>
+        <div data-f><div class="ic"><span data-logo="lifeline"></span><i></i><span data-logo="finsight"></span></div><h3>Vos placements, saisis une fois</h3><p>Vous les notez dans Lifeline. Finsight les lit pour les analyser, sans jamais les modifier.</p></div>
+        <div data-f><div class="ic"><span data-logo="finsight"></span><i></i><span data-logo="lifeline"></span></div><h3>L’alerte arrive au bon endroit</h3><p>Finsight surveille un cours, Lifeline vous prévient sur le téléphone.</p></div>
       </div>
     </div>
   </section>
 
-  <section class="made wrap" id="fabrication" aria-labelledby="t-fab">
-    <h2 class="reveal" id="t-fab">Comment c'est fait</h2>
-    <p class="intro">Vos données restent chez vous : l'application tourne sur votre serveur et n'est jamais exposée sur Internet.</p>
-
-    <figure class="diagram reveal">
-      <figcaption class="visually-hidden">Schéma : vos appareils passent par un réseau privé chiffré pour joindre votre serveur. Sur ce serveur, Docker fait tourner l'interface, l'API et la base de données ; l'IA tourne en local. L'API lit seulement quelques services externes. Paladon n'est jamais exposé sur Internet.</figcaption>
-      <div class="flow">
-        <div class="node" role="button" tabindex="0" data-info="Votre téléphone ou votre ordinateur : l'interface s'ouvre dans le navigateur, par votre réseau privé.">
-          <svg class="icon" focusable="false"><use href="#i-home"/></svg>
-          <p class="node-title">Vos appareils</p>
-          <p class="node-sub">Téléphone, ordinateur</p>
-        </div>
-        <div class="connector"><span class="packet"></span></div>
-        <div class="node" role="button" tabindex="0" data-info="Un VPN chiffré relie vos appareils à votre serveur. Aucune porte n'est ouverte sur Internet.">
-          <svg class="icon" focusable="false"><use href="#i-lock"/></svg>
-          <p class="node-title">Réseau privé</p>
-          <p class="node-sub">VPN chiffré, Tailscale par exemple</p>
-        </div>
-        <div class="connector"><span class="packet"></span></div>
-        <div class="node node-host" role="button" tabindex="0" data-info="L'interface, l'API et la base de données tournent dans des conteneurs Docker, avec l'IA locale Ollama à côté.">
-          <p class="node-title"><svg class="icon icon-inline" focusable="false"><use href="#i-server"/></svg>Votre serveur, chez vous</p>
-          <div class="host-inner">
-            <div class="group">
-              <p class="group-title">Docker</p>
-              <span class="pill">Interface</span>
-              <span class="pill">API</span>
-              <span class="pill">Base de données</span>
-            </div>
-            <div class="group">
-              <p class="group-title">IA locale</p>
-              <span class="pill pill-accent">Ollama</span>
-            </div>
-          </div>
-        </div>
-        <div class="connector connector-ext"><span class="packet"></span></div>
-        <div class="node node-ext" role="button" tabindex="0" data-info="Paladon les interroge en lecture seule : cours, météo, actualités. Le tableau plus bas dit ce qui leur est envoyé.">
-          <p class="node-title">Services externes</p>
-          <p class="node-sub">Lecture seule : cours, météo, actualités…</p>
-        </div>
-      </div>
-      <p class="flow-info" id="flow-info" aria-live="polite">Survolez ou touchez un élément pour voir son rôle.</p>
-      <p class="diagram-note">Paladon n'est jamais exposé sur Internet. Ce site de présentation est hébergé à part et ne voit aucune donnée.</p>
-    </figure>
-
-    <dl class="spec">
-      <div class="t1"><dt>Docker</dt><dd class="key">Rien ne quitte votre machine</dd><dd>Sur votre machine (un Mac mini, un mini-PC, un serveur domestique), dans des conteneurs Docker. Rien n'est hébergé ailleurs.</dd></div>
-      <div class="t2"><dt>Tailscale</dt><dd class="key">Accessible de partout, ouvert nulle part</dd><dd>Par un réseau privé chiffré (Tailscale). Aucune porte n'est ouverte sur Internet.</dd></div>
-      <div class="t3"><dt>Ollama</dt><dd class="key">Une IA qui ne parle qu'à vous</dd><dd>Un modèle local avec Ollama. Aucune donnée n'est transmise à une IA en ligne.</dd></div>
-      <div class="t4"><dt>Tests</dt><dd class="key">Chaque chiffre est testé</dd><dd class="num">~<span data-count="1000">1 000</span> tests</dd><dd>Calculés par du code testé (environ 1 000 tests). L'IA ne fait que les mettre en mots : si son texte contient un chiffre inventé, il est remplacé par le résumé du code.</dd></div>
-      <div class="t5"><dt>DSP2</dt><dd class="key">Vos banques en lecture seule</dd><dd>En lecture seule, par la norme DSP2, après votre accord auprès de la banque. Les livrets se saisissent à la main.</dd></div>
-      <div class="t6"><dt>age</dt><dd class="key">Des sauvegardes chiffrées</dd><dd>Elles sont stockées chez vous.</dd></div>
-    </dl>
-
-    <h3 id="t-sources">D'où viennent les informations</h3>
-    <p class="intro">Ollama, les imports de fichiers (relevés CSV), tennis-data<span aria-hidden="true">*</span> et Natural Earth restent sur la machine. Le reste, ce sont des services externes interrogés en lecture seule ; ceux qui demandent une clé sont facultatifs.</p>
-    <div class="filters" role="group" aria-label="Filtrer les services par catégorie">
-      <button type="button" aria-pressed="true" data-f="all">Tous</button>
-      <button type="button" aria-pressed="false" data-f="banque">Banque</button>
-      <button type="button" aria-pressed="false" data-f="bourse">Bourse</button>
-      <button type="button" aria-pressed="false" data-f="actus">Actus</button>
-      <button type="button" aria-pressed="false" data-f="meteo">Météo et carte</button>
-      <button type="button" aria-pressed="false" data-f="paris">Paris</button>
-      <button type="button" aria-pressed="false" data-f="sports">Sports et Live</button>
+  <section class="house" id="maison" data-cam="house">
+    <h2 data-f>Elles tournent chez vous, sur votre machine.</h2>
+    <div class="flow" data-f>
+      <div class="node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v8a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19z"/></svg><b>Vos appareils</b><p>Téléphone, ordinateur</p></div><div class="wire"></div>
+      <div class="node vpn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="3"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg><b>Réseau privé</b><p>VPN chiffré, Tailscale par exemple</p></div><div class="wire"></div>
+      <div class="node host"><div class="box"></div><div class="in-host"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="4" width="17" height="7" rx="2"/><rect x="3.5" y="13" width="17" height="7" rx="2"/><path d="M7.5 7.5h.01M7.5 16.5h.01"/></svg>Votre serveur</b><div class="grp">Docker<div><span>Interface</span><span>API</span><span>Base de données</span></div></div><div class="grp">IA locale<div><span class="ok">Ollama</span></div></div></div></div><div class="wire out"></div>
+      <div class="node ext"><b>Services externes</b><p>Cours, météo, actualités, Claude… <a href="#api">Voir la liste</a></p></div>
     </div>
-    <ul class="sources" aria-label="Services externes utilisés par Paladon">
-        <li data-cat="banque"><h4>Enable Banking <span class="tag">Optionnel</span></h4><p class="src-use">Opérations et soldes des comptes courants (norme DSP2)</p><p class="src-sent"><span>Envoyé :</span> Des demandes de lecture, après accord de la banque</p></li>
-        <li data-cat="bourse"><h4>Yahoo Finance</h4><p class="src-use">Cours des ETF et des titres européens</p><p class="src-sent"><span>Envoyé :</span> Le symbole ou l'ISIN du titre</p></li>
-        <li data-cat="bourse"><h4>Finnhub <span class="tag">Optionnel</span></h4><p class="src-use">Actualités d'un titre suivi</p><p class="src-sent"><span>Envoyé :</span> Le symbole du titre</p></li>
-        <li data-cat="meteo"><h4>Open-Meteo</h4><p class="src-use">Météo</p><p class="src-sent"><span>Envoyé :</span> Le nom de la ville choisie, puis ses coordonnées</p></li>
-        <li data-cat="actus"><h4>Flux RSS</h4><p class="src-use">Actualités IA, Tech, Dev et Monde</p><p class="src-sent"><span>Envoyé :</span> Rien de personnel</p></li>
-        <li data-cat="actus"><h4>Arena (LMArena)</h4><p class="src-use">Classement des modèles d'IA</p><p class="src-sent"><span>Envoyé :</span> Rien de personnel</p></li>
-        <li data-cat="paris sports"><h4>ESPN<span aria-hidden="true">*</span></h4><p class="src-use">Résultats du tennis ; matchs et classements des équipes suivies (foot, NBA, MLB)</p><p class="src-sent"><span>Envoyé :</span> La date, la compétition ou l'équipe demandée</p></li>
-        <li data-cat="paris"><h4>The Odds API<span aria-hidden="true">*</span> <span class="tag">Optionnel</span></h4><p class="src-use">Matchs à venir et cotes</p><p class="src-sent"><span>Envoyé :</span> La clé et le nom des compétitions</p></li>
-        <li data-cat="paris"><h4>Google Actualités<span aria-hidden="true">*</span></h4><p class="src-use">Titres récents lus par l'IA avant un pari</p><p class="src-sent"><span>Envoyé :</span> Le nom du joueur ou du tournoi</p></li>
-        <li data-cat="sports"><h4>PandaScore <span class="tag">Optionnel</span></h4><p class="src-use">Matchs d'esport suivis (LoL, CS)</p><p class="src-sent"><span>Envoyé :</span> La clé et l'équipe suivie</p></li>
-        <li data-cat="sports"><h4>Lichess</h4><p class="src-use">Parties des joueurs d'échecs suivis</p><p class="src-sent"><span>Envoyé :</span> L'identifiant FIDE du joueur</p></li>
-        <li data-cat="sports"><h4>Twitch <span class="tag">Optionnel</span></h4><p class="src-use">Chaînes suivies en direct (section Live)</p><p class="src-sent"><span>Envoyé :</span> La clé et le nom des chaînes suivies</p></li>
-    </ul>
-    <button type="button" class="more-btn" id="more-sources" aria-expanded="false">Voir les 8 autres sources</button>
-    <p class="note">* Paris fictifs : pour l'instant, uniquement sur le tennis. Le fichier tennis-data sert à régler et tester le modèle sur les saisons passées ; ESPN, The Odds API et Google Actualités alimentent les matchs à venir.</p>
+    <div class="facts">
+      <div data-f><h3>Sur votre machine</h3><p>Un Mac mini, un petit PC, un serveur de salon : toutes les applications y tournent, avec leurs données.</p></div>
+      <div data-f><h3>Fermées à Internet</h3><p>Vos appareils les rejoignent par un réseau privé chiffré. Aucune porte n’est ouverte sur l’extérieur.</p></div>
+      <div data-f><h3>Une IA qui reste là</h3><p>Dans Lifeline, Finsight et Mindform, l’IA tourne chez vous. Operator, lui, pilote Claude avec votre propre compte.</p></div>
+      <div data-f><h3>Sauvegardées chaque nuit</h3><p>Une copie chiffrée par application, et une restauration réellement essayée.</p></div>
+    </div>
   </section>
 
-  <section class="log wrap" id="journal" aria-labelledby="t-journal">
-    <h2 class="reveal" id="t-journal">Journal</h2>
-    <ol>
-      <li><span class="ver">2.2.0</span><time datetime="2026-12-13">13 déc. 2026</time><span>Copilote : nouveaux outils (échéances fiscales, augmentation de salaire, dividendes reçus…).</span></li>
-      <li><span class="ver">2.1.4</span><time datetime="2026-12-12">12 déc. 2026</time><span>Bourse › Secteurs (jour, semaine, mois), secteurs en couleur.</span></li>
-      <li><span class="ver">2.1.3</span><time datetime="2026-12-11">11 déc. 2026</time><span>Sports : échecs et classements. Nouvelle section Live (Twitch).</span></li>
-      <li><span class="ver">2.1.0</span><time datetime="2026-12-11">11 déc. 2026</time><span>Nouvelle section Sports : équipes suivies, matchs, alertes.</span></li>
-      <li><span class="ver">2.0.7</span><time datetime="2026-12-10">10 déc. 2026</time><span>Bourse › Hausses et baisses ; audit de sécurité.</span></li>
-      <li><span class="ver">2.0.6</span><time datetime="2026-12-06">6 déc. 2026</time><span>Bourse : mode écran, carte de chaleur, alertes, dividendes.</span></li>
-      <li><span class="ver">2.0.5</span><time datetime="2026-12-06">6 déc. 2026</time><span>Impôts : assistant fiche de paie, simulation de salaire.</span></li>
-      <li><span class="ver">2.0.1</span><time datetime="2026-12-05">5 déc. 2026</time><span>Cours de bourse en direct.</span></li>
-      <li><span class="ver">2.0.0</span><time datetime="2026-12-04">4 déc. 2026</time><span>Interface en anglais, Royaume-Uni et livre sterling.</span></li>
-      <li><span class="ver">1.3.0</span><time datetime="2026-12-03">3 déc. 2026</time><span>Nouvelle interface.</span></li>
-    </ol>
+  <section class="api" id="api" data-cam="api">
+    <div><h2 data-f>Les API qu’elles utilisent.</h2><p class="lead" data-f>Ce que chaque application va chercher dehors, et ce que le service reçoit en échange.</p><div class="tabs" role="tablist" aria-label="Applications"></div></div>
+    <ul class="list" role="tabpanel"></ul>
   </section>
 
-  <section class="contact wrap" id="contact" aria-labelledby="t-contact">
-    <h2 class="reveal" id="t-contact">Une question, une idée ?</h2>
-    <div class="col">
-      <p>Vous voulez Paladon chez vous ? Écrivez à <a class="link" href="mailto:contact@paladon.net">contact@paladon.net</a> : le projet est partagé gratuitement avec les personnes intéressées. Ce n'est pas un projet commercial, rien n'est vendu.</p>
-      <p class="gain-title">En écrivant, vous pouvez :</p>
-      <ul class="gain"><li>recevoir le projet pour l'installer sur votre machine ;</li><li>échanger sur l'architecture et l'auto-hébergement ;</li><li>proposer une idée.</li></ul>
-      <p class="mailrow"><a class="link" id="mail-addr" href="mailto:contact@paladon.net">contact@paladon.net</a> <button type="button" class="copybtn" id="copy-mail">Copier</button> <span id="copy-mail-status" role="status"></span></p>
-      <p>Le formulaire ouvre votre messagerie avec le message prêt à partir. Aucun serveur, rien n'est enregistré sur ce site.</p>
-      <form id="contact-form" action="mailto:contact@paladon.net" method="post" enctype="text/plain" novalidate>
-        <label for="cf-name">Votre nom (facultatif)</label>
-        <input id="cf-name" name="name" type="text" autocomplete="name">
-        <label for="cf-message">Message</label>
-        <textarea id="cf-message" name="message" rows="5" required aria-describedby="cf-error"></textarea>
-        <p class="form-error" id="cf-error" role="alert"></p>
-        <button class="btn" type="submit">Ouvrir ma messagerie</button>
-        <div id="cf-fallback" hidden>
-          <p>Votre messagerie ne s'est pas ouverte ? Envoyez le message depuis votre webmail, ou copiez-le.</p>
-          <p class="actions">
-            <a class="link" id="cf-gmail" href="#" target="_blank" rel="noopener noreferrer">Ouvrir dans Gmail</a>
-            <a class="link" id="cf-outlook" href="#" target="_blank" rel="noopener noreferrer">Ouvrir dans Outlook.com</a>
-            <button class="linkbtn" type="button" id="cf-copy">Copier le message</button>
-          </p>
-          <p id="cf-copy-status" role="status"></p>
-        </div>
-      </form>
-    </div>
+  <section class="end" id="contact" data-cam="end">
+    <p data-f>Paladon est un projet personnel : rien n’est à vendre. Si vous voulez l’installer chez vous, <span class="nb">écrivez-moi</span>.</p>
+    <div data-f><a class="go" href="mailto:contact@paladon.net">Écrire à contact@paladon.net</a></div>
+    <footer>
+      <div><a href="#lifeline">Lifeline</a><a href="#finsight">Finsight</a><a href="#mindform">Mindform</a><a href="#operator">Operator</a></div>
+      <p>Paladon, projet personnel sans but commercial : rien n’y est vendu, il est partagé gratuitement. Sans traceur ni cookie. © 2026 Paladon.</p>
+      <p>Crédits : classement des IA, LMArena (CC BY 4.0) · météo, Open-Meteo (CC BY 4.0) · carte du monde, Natural Earth (domaine public). Les autres marques citées appartiennent à leurs propriétaires. Captures réelles, données fictives.</p>
+      <div class="law"><a href="mentions-legales.html">Mentions légales</a><a href="https://github.com/Kramaloww/Paladon-vitrine" target="_blank" rel="noopener noreferrer">Code source du site</a></div>
+    </footer>
   </section>
 </main>
-
-<dialog class="lightbox" aria-label="Visionneuse de captures">
-  <button type="button" class="lb-btn lb-close" aria-label="Fermer">×</button>
-  <button type="button" class="lb-btn lb-prev" aria-label="Capture précédente">‹</button>
-  <figure><img alt=""><figcaption></figcaption></figure>
-  <button type="button" class="lb-btn lb-next" aria-label="Capture suivante">›</button>
-</dialog>
-
-<footer class="site-footer">
-  <div class="wrap">
-    <p>Paladon, projet personnel sans but commercial : rien n'y est vendu, il est partagé gratuitement. Sans traceur ni cookie. © 2026 Paladon.</p>
-    <p>Crédits : classement des IA, LMArena (CC BY 4.0) · météo, Open-Meteo (CC BY 4.0) · carte du monde, Natural Earth (domaine public). Les autres marques citées appartiennent à leurs propriétaires.</p>
-    <p><a class="link" href="mentions-legales.html">Mentions légales</a> · <a class="link" href="https://github.com/Kramaloww/Paladon-vitrine" target="_blank" rel="noopener noreferrer">Code source du site</a></p>
-  </div>
-</footer>
-
+<noscript><div class="nojs"><p>La présentation complète de chaque application a besoin de JavaScript. En bref :</p><div class="lifeline"><h3>Lifeline</h3><p>Ce qu’il vous reste jusqu’à la paie, ce qui tombe cette semaine, ce qu’il y a à faire. Une page, lue en une minute.</p></div><div class="finsight"><h3>Finsight</h3><p>Les indices, les secteurs et vos placements sur le même écran. Finsight regarde et explique ; il ne passe jamais d’ordre.</p></div><div class="mindform"><h3>Mindform</h3><p>Vous écrivez une note, vous en citez une autre : le lien se dessine. Peu à peu, la carte de ce que vous avez en tête apparaît.</p></div><div class="operator"><h3>Operator</h3><p>Vous décrivez le travail, vous suivez l’agent en direct, vous l’arrêtez quand vous voulez.</p></div></div></noscript>
+<main id="page" tabindex="-1" hidden></main>
 </body>
 </html>
